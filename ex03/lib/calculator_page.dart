@@ -11,14 +11,20 @@ class CalculatorPage extends StatefulWidget {
 
 
 class _CalculatorPageState extends State<CalculatorPage> {
+  
+  // These variables hold the current expression and result displayed on the calculator.
+  // The state object keeps track of these variables and updates the UI when they change.
   String expression = "";
   String result = "0";
 
+  // Updates the expression and result based on the button pressed.
+  // It also updates the widget TextFiels, even if this widget is not stateful and is defined in another file.
   void onButtonPressed(String value) {
     setState(() {
-      final calcState = handleButtonPress(value, expression, result);
-      expression = calcState.expression;
-      result = calcState.result;
+      // Returns the ExprAndResult object containing the updated expression and result.
+      final changedState = handleButtonPress(value, expression, result);
+      expression = changedState.expression;
+      result = changedState.result;
     });
   }
 

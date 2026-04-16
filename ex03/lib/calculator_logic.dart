@@ -13,12 +13,12 @@ ExprAndResult handleButtonPress(String value, String expression, String result) 
   } else if (value == "C") {
     if (expression.isNotEmpty) {
       return ExprAndResult(expression.substring(0, expression.length - 1), result);
-    } else {
+    } else { // Do nothing if expression is already empty.
       return ExprAndResult(expression, result);
     }
   } else if (value == "=") {
     return ExprAndResult(expression, calculateExpression(expression));
-  } else {
+  } else {    // Append the button value to the current expression 
     return ExprAndResult(expression + value, result);
   }
 }
@@ -26,13 +26,13 @@ ExprAndResult handleButtonPress(String value, String expression, String result) 
 
 String calculateExpression(String expression) {
   try {
-    final expStr = expression.replaceAll('x', '*');
+    final expString = expression.replaceAll('x', '*'); // Must replace 'x' with '*' for math_expressions to work
     final grammarParser = GrammarParser();
-    final exp = grammarParser.parse(expStr);
+    final expr = grammarParser.parse(expString);
     ContextModel contextModel = ContextModel();
-    double eval = exp.evaluate(EvaluationType.REAL, contextModel);
-    return eval.toString();
+    double result = expr.evaluate(EvaluationType.REAL, contextModel);
+    return result.toString();
   } catch (e) {
-    return "Error";
+    return "Error!!!";
   }
 }

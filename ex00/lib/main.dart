@@ -12,15 +12,14 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(           // Use MaterialApp widget for basic app structure
-      home: BasicScreen(),
-      debugShowCheckedModeBanner: false, // Hide the debug banner
+      home: MyPage(),
     );
   }
 }
 
 
-class BasicScreen extends StatelessWidget {
-  const BasicScreen({super.key});
+class MyPage extends StatelessWidget {
+  const MyPage({super.key});
 
   void _handleButtonPress() {
     debugPrint('Button pressed');

@@ -25,9 +25,6 @@ class CalculatorContent extends StatelessWidget {
               return GridView.count(
                 crossAxisCount: 5,
                 childAspectRatio: buttonWidth / buttonHeight,
-                // crossAxisSpacing: 0,
-                // mainAxisSpacing: 0,
-                // padding: EdgeInsets.zero,
                 children: drawButtons(onButtonPressed),
               );
             },
