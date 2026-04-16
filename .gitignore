@@ -1,0 +1,39 @@
+# Flutter / Dart / build
+.dart_tool/
+.packages
+.pub-cache/
+build/
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/*.keystore
+android/app/google-services.json
+
+# iOS/macOS
+ios/Pods/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/.symlinks/
+**/ios/Flutter/.last_build_id
+macos/Flutter/ephemeral/
+macos/Flutter/Generated.xcconfig
+macos/Flutter/flutter_export_environment.sh
+
+# Web
+web/.dart_tool/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Misc
+.DS_Store
+
+# Jaka
+_unused/
+_dart_basics/
+_flutter_basics/
+
