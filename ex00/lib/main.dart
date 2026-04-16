@@ -5,13 +5,12 @@ void main() {
 }
 
 
-// Can we do it without a extends StatelessWidget? No, in Flutter, all widgets must extend either StatelessWidget or StatefulWidget (or another widget class) to be part of the widget tree.
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(           // Use MaterialApp widget for basic app structure
+    return const MaterialApp(
       home: MyPage(),
     );
   }

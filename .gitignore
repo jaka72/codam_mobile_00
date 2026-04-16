@@ -36,4 +36,5 @@ web/.dart_tool/
 _unused/
 _dart_basics/
 _flutter_basics/
+*.pdf
 
